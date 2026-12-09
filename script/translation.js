@@ -6,7 +6,7 @@ const translations = {
       welcomeHeadline: "WE ARE GETTING MARRIED!",
       welcomeSubheadline: "We would be honoured to surround ourselves with the people we love in celebration of our joyous union.",
       lovelyCouple: "JASON & ADA",
-      rsvpButton: "RSVP",
+      rsvpButton: "The day is finally here!",
 
       // rsvp section
       RSVPbefore: "by 26/11/2026",
@@ -88,7 +88,7 @@ const translations = {
       welcomeHeadline: "我們要結婚了！",
       welcomeSubheadline: "有生之年•欣喜相逢<br>佳期已定•敬備喜筵<br><br>誠摯邀請您參加我們的婚禮喜宴",
       lovelyCouple: "傑晟 與 張融",
-      rsvpButton: "敬請回覆",
+      rsvpButton: "这一天终于到来了！",
 
       // rsvp section
       RSVPbefore: "請於2026年11月26日前回覆",
